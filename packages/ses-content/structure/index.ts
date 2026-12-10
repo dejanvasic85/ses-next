@@ -1,4 +1,4 @@
-import {StructureBuilder} from 'sanity/desk'
+import {StructureBuilder} from 'sanity/structure'
 
 export const structure = (S: StructureBuilder) => {
   return S.list()
