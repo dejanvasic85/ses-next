@@ -22,7 +22,7 @@
   "dependencies": {
     "@sanity/client": "8.9.0",
     "@sanity/import": "7.0.4",
-    "@sanity/vision": "6.17.0",
+    "@sanity/vision": "7.0.0",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-is": "19.3.0",
