@@ -26,7 +26,7 @@
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-is": "19.3.0",
-    "sanity": "6.17.0",
+    "sanity": "7.0.0",
     "styled-components": "6.5.3"
   },
   "devDependencies": {
