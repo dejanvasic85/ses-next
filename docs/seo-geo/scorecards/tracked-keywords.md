@@ -57,6 +57,7 @@ terms we're losing badly (the long game). Baseline positions recorded for month-
 | 4   | electrician seddon                  | 61    | 9.85         | /locations/electrician-seddon                                    |
 | 5   | mains power upgrade melbourne       | 52    | 13.71        | /services/mains-upgrades                                         |
 | 6   | melbourne electrical blog           | 28    | 8.46         | /blog                                                            |
+| 11  | electrician yarraville              | 221   | 9.94         | /locations/electrician-yarraville                                |
 
 ### High-demand, ranking poorly — long game
 
@@ -66,6 +67,8 @@ terms we're losing badly (the long game). Baseline positions recorded for month-
 | 8   | electrical safety testing          | 266   | 23.88        | /services/electrical-testing                           |
 | 9   | electrician altona                 | 375   | 19.72        | /locations/electrician-altona                          |
 | 10  | smoke alarm installation melbourne | 213   | 46.50        | /services/smoke-alarms                                 |
+
+Keyword 11 was added in December 2026 from the November export (#793).
 
 **Review note:** revisit monthly. Promote any keyword that breaks into the top 10; if a near-miss
 reaches page 1 and holds, graduate it and add a fresh near-miss from the latest export.
