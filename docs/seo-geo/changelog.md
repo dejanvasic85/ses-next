@@ -21,6 +21,21 @@ of this file, because the repo is public.
 - **Issue:** #number
 ```
 
+## 2026-12
+
+### 2026-12-15: Page titles no longer cut off in Google (code change)
+
+- **Why:** service and blog titles had " | Storm Electrical Solutions" added to the end, even when the
+  Sanity SEO title already ended in "| SES". Live titles read "... | SES | Storm Electrical Solutions",
+  and 28 of 45 sitemap pages had titles over 60 characters, so Google cut them off.
+- **Changes:** a new `brandedTitle` helper in `packages/ses-next/src/lib/pageTitle.ts` is used by
+  service pages and blog posts. It keeps a title that already ends in the brand. Otherwise it adds
+  "Storm Electrical Solutions" if the result fits in 60 characters, then "SES", then nothing.
+- **Published:** when the PR merges. The merge commit date in `git log` is the publish date.
+- **Baseline:** 28 of 45 sitemap titles over 60 characters on 15 December.
+- **Issue:** #793
+- **Billing note:** a code change, so `/git-invoice` bills it.
+
 ## 2026-11
 
 ### 2026-11-13: Google Business Profile categories added

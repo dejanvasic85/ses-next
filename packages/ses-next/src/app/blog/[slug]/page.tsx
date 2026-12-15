@@ -9,6 +9,7 @@ import { CustomImage } from '@/components/CustomImage';
 import { SanityImage } from '@/components/SanityImage';
 import { getBlogPosts, getSiteSettings } from '@/lib/content/contentService';
 import { tagsWithCountFromBlogs } from '@/lib/blogUtils';
+import { brandedTitle } from '@/lib/pageTitle';
 import { safeJsonLd } from '@/lib/structuredData';
 
 type BlogPostPageProps = {
@@ -45,7 +46,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   }
 
   return {
-    title: `${post.title} | ${siteSettings.companyName}`,
+    title: brandedTitle(post.title, siteSettings.companyName),
     description: post.description,
     alternates: {
       canonical: `/blog/${slug}`,

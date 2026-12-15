@@ -12,6 +12,7 @@ import {
   getServices,
   getSiteSettings,
 } from '@/lib/content/contentService';
+import { brandedTitle } from '@/lib/pageTitle';
 import { faqJsonLd, safeJsonLd } from '@/lib/structuredData';
 import { Container } from '@/components/Container';
 import { CustomImage } from '@/components/CustomImage';
@@ -73,7 +74,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   const description = service.seoDescription ?? undefined;
 
   return {
-    title: `${title} | ${siteSettings.companyName}`,
+    title: brandedTitle(title, siteSettings.companyName),
     description,
     alternates: {
       canonical: canonicalPath,
