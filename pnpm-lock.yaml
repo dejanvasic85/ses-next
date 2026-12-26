@@ -237,8 +237,8 @@ importers:
         specifier: 3.1145.0
         version: 3.1145.0
       '@fontsource-variable/onest':
-        specifier: 5.3.1
-        version: 5.3.1
+        specifier: 6.0.0
+        version: 6.0.0
       '@fontsource-variable/schibsted-grotesk':
         specifier: 5.3.0
         version: 5.3.0
@@ -1529,8 +1529,8 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@fontsource-variable/onest@5.3.1':
-    resolution: {integrity: sha512-xaaw6G4HDB2/RczsWLD/2bnib4ykmQlTlBUN3GOEOiyErilZukQWVJG95h9zwAy0i8KY+QzDa+COPfqhI72Acw==}
+  '@fontsource-variable/onest@6.0.0':
+    resolution: {integrity: sha512-C6z7s2ppDb5LswVFjhdGD5tfd39xLfPnLLTKo9fG6ZaLdGjPt7CZde/bfDOFJnHNScr9klWuMW0GwN9bodgw6Q==}
 
   '@fontsource-variable/schibsted-grotesk@5.3.0':
     resolution: {integrity: sha512-ndS6H/KICWANchlHF3q4UdZD+xrZ3Ji0rUobIuXlgvDUzDfqZDsVuXPXZb636nJZMHE9zZ9Fmwgqazm8hMB50Q==}
@@ -9502,7 +9502,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@fontsource-variable/onest@5.3.1': {}
+  '@fontsource-variable/onest@6.0.0': {}
 
   '@fontsource-variable/schibsted-grotesk@5.3.0': {}
 
