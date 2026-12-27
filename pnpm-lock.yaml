@@ -240,8 +240,8 @@ importers:
         specifier: 6.0.0
         version: 6.0.0
       '@fontsource-variable/schibsted-grotesk':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 6.0.0
+        version: 6.0.0
       '@playwright/test':
         specifier: 1.66.1
         version: 1.66.1
@@ -1532,8 +1532,8 @@ packages:
   '@fontsource-variable/onest@6.0.0':
     resolution: {integrity: sha512-C6z7s2ppDb5LswVFjhdGD5tfd39xLfPnLLTKo9fG6ZaLdGjPt7CZde/bfDOFJnHNScr9klWuMW0GwN9bodgw6Q==}
 
-  '@fontsource-variable/schibsted-grotesk@5.3.0':
-    resolution: {integrity: sha512-ndS6H/KICWANchlHF3q4UdZD+xrZ3Ji0rUobIuXlgvDUzDfqZDsVuXPXZb636nJZMHE9zZ9Fmwgqazm8hMB50Q==}
+  '@fontsource-variable/schibsted-grotesk@6.0.0':
+    resolution: {integrity: sha512-T95wOvhqQ7mWtPRVwMGatXC+76OEEqo3iYUDdftXa/GTsUo85ybDHL5MtzfmKxnEyFtU076nkB+ZKFWp53zYUw==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -9504,7 +9504,7 @@ snapshots:
 
   '@fontsource-variable/onest@6.0.0': {}
 
-  '@fontsource-variable/schibsted-grotesk@5.3.0': {}
+  '@fontsource-variable/schibsted-grotesk@6.0.0': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
